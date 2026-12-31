@@ -12,8 +12,7 @@ st.subheader("Pakistan Food Price Trends | 2004–2026")
 st.caption("An exploratory analysis of monthly retail prices across five Pakistani cities.")
 
 DATA_URL = "https://huggingface.co/datasets/junaid008/pak_food_prices/resolve/main/csv/pak_food_prices.csv"
-DATA_PATH = Path("data/pak_food_prices.csv")
-
+DATA_PATH = Path("pak_food_prices_cleaned.csv")
 @st.cache_data
 def load_data():
     if DATA_PATH.exists():
